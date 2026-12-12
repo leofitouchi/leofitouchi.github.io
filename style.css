@@ -575,3 +575,91 @@ a.pub-title:hover {
   .about { grid-template-columns: 1fr; gap: 28px; }
   .about__portrait { width: 220px; height: auto; aspect-ratio: 5 / 6; }
 }
+
+/* Section tabs as underlined labels sitting on the dividing line */
+header.wrap { padding-bottom: 30px; }
+.tabs { background: var(--bg); border-bottom: 1px solid #c9d0d5; }
+main { background: #eef0f1; }
+.tabs ul {
+  background: none;
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0;
+  gap: 40px;
+  flex-wrap: nowrap;
+}
+.tabs__thumb { top: auto; bottom: -2px; height: 4px; border-radius: 4px; background: #1d1d1f; box-shadow: none; }
+.tabs a { padding: 14px 2px 16px; border-radius: 0; color: #a1a1a6; font-size: 1.6rem; font-weight: 600; letter-spacing: -0.012em; }
+.tabs a[aria-current="page"] { color: #1d1d1f; }
+@media (max-width: 900px) {
+  .tabs ul { flex-direction: row; width: auto; gap: 18px; border-radius: 0; }
+  .tabs a { padding: 12px 0 14px; font-size: 1.2rem; }
+  .tabs__thumb { display: block; }
+  .tabs a[aria-current="page"] { background: none; border-radius: 0; box-shadow: none; }
+}
+
+/* Publication titles carry the same weight as the bio text */
+a.pub-title { color: #1c2933; }
+.pubs--stacked .pub-title { font-weight: 700; }
+.pubs--stacked .pub-venue { color: #555; }
+
+/* Apple-like pass across the site */
+:root { --text: #1d1d1f; --muted: #6e6e73; --accent: #0066cc; --rule: #d2d2d7; }
+body { letter-spacing: -0.011em; }
+a { border-bottom: 0; }
+a:hover { text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.tabs a:hover, .profile-buttons a:hover { text-decoration: none; }
+main { background: #f5f5f7; }
+.tabs { border-bottom-color: #d2d2d7; }
+.about__portrait { border-radius: 28px; }
+.about__head { border-bottom-color: #d2d2d7; }
+.about__name { font-size: 3.5rem; font-weight: 700; letter-spacing: -0.025em; }
+.about__role { color: #1d1d1f; }
+.about__affil { color: #6e6e73; }
+a.pub-title { color: #1d1d1f; }
+a.pub-title:hover { color: #0066cc; text-decoration: none; }
+.pubs--stacked .pub-title { font-weight: 600; letter-spacing: -0.015em; }
+.pubs--stacked .pub-venue { color: #6e6e73; }
+.pubs--stacked .pub-venue cite { color: #1d1d1f; }
+.ref {
+  border: 1px solid #0071e3;
+  border-radius: 980px;
+  padding: 1px 12px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: #0071e3;
+}
+.ref:hover { background: #0071e3; border-color: #0071e3; color: #ffffff; text-decoration: none; }
+.about__text > p:not([class]) a.lab-link { color: #0066cc; }
+
+/* One type scale: publication text matches the bio; no hairline under the name */
+.pubs--stacked .pub-title { font-size: 1.5rem; }
+.pubs--stacked .pub-authors, .pubs--stacked .pub-venue { font-size: 1.4rem; }
+.ref { font-size: 1.05rem; }
+.about__head { border-bottom: 0; padding-bottom: 0; margin-bottom: 24px; }
+.about__portrait { border-radius: 10px; }
+.about__head { text-align: center; border-bottom: 2px solid #1d1d1f; padding-bottom: 22px; margin-bottom: 26px; }
+.about__affil { color: #1d1d1f; }
+
+/* Strong rules as the site's motif; quieter links and publication titles */
+.tabs { border-bottom: 2px solid #1d1d1f; }
+.tabs__thumb { bottom: -2px; height: 6px; border-radius: 0; }
+.about__text > p:not([class]) a.lab-link { color: #1d1d1f; text-decoration: underline; text-decoration-color: #b0b0b5; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.about__text > p:not([class]) a.lab-link:hover { color: #1d1d1f; text-decoration-color: #1d1d1f; }
+.profile-buttons { justify-content: center; }
+.pubs--stacked .pub-title { font-size: 1.4rem; font-weight: 500; letter-spacing: -0.011em; }
+.pubs--stacked .pub-authors, .pubs--stacked .pub-venue { font-size: 1.3rem; }
+a.pub-title { color: #0066cc; }
+a.pub-title:hover { color: #0066cc; text-decoration: underline; }
+:root { --accent: #3f5a6b; }
+a.pub-title, a.pub-title:hover { color: #3f5a6b; }
+.ref { border-color: #8fa0ab; color: #3f5a6b; }
+.ref:hover { background: #3f5a6b; border-color: #3f5a6b; color: #ffffff; }
+.tabs { border-top: 0; }
+header.wrap { padding-bottom: 40px; }
+.about__portrait { border-radius: 0; }
+@media (max-width: 800px) { .about__portrait { margin: 0 auto; } }
