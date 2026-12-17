@@ -690,3 +690,13 @@ a.pub-title:hover { text-decoration: underline; text-decoration-color: #b0b0b5; 
 
 /* Essai : titres en bleu marine profond (signale le lien sans crier) */
 a.pub-title, a.pub-title:hover { color: #1f3c66; }
+
+/* Lab links in the bio: same navy as publication titles, thin underline */
+.about__text > p:not([class]) a.lab-link {
+  color: #1f3c66;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+  text-decoration-color: rgba(31, 60, 102, 0.35);
+}
+.about__text > p:not([class]) a.lab-link:hover { text-decoration-color: currentColor; }
